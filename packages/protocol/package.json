@@ -1,6 +1,6 @@
 {
   "name": "@signeto/protocol",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Canonical action bytes (RFC 8785), display templates, receipts and signature verification for Signeto: the trust-path primitives every Signeto component shares.",
   "license": "Apache-2.0",
   "type": "module",
