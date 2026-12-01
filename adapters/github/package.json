@@ -1,6 +1,6 @@
 {
   "name": "@signeto/adapter-github",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Signeto GitHub adapter (mint mode): merge pull requests and dispatch workflows with a per-action GitHub App installation token.",
   "license": "Apache-2.0",
   "type": "module",

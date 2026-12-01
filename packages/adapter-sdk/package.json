@@ -1,6 +1,6 @@
 {
   "name": "@signeto/adapter-sdk",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Signeto adapter interface: manifest, resolve/mint/custody/execute hooks, AdapterError, manifest validation.",
   "license": "Apache-2.0",
   "type": "module",

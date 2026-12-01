@@ -1,6 +1,6 @@
 {
   "name": "@signeto/adapter-alpaca",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Signeto Alpaca adapter (custody mode, paper trading): place and cancel orders only after the approver signs the exact order on their phone.",
   "license": "Apache-2.0",
   "type": "module",
